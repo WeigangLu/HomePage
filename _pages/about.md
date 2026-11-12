@@ -10,13 +10,15 @@ redirect_from:
 
 <h1 class="main-heading">Welcome to my Homepage!</h1>
 
-I am a <strong>Full Professor</strong> at the <a href="https://cs.nwu.edu.cn/">School of Computer Science</a>, <a href="https://www.nwu.edu.cn/">Northwest University (NWU, 西北大学)</a>, Xi'an, China. Before that, I was a Postdoctoral Fellow at the <a href="https://www.hkust.edu.hk/">Hong Kong University of Science and Technology (HKUST)</a>, working in the Department of Civil and Environmental Engineering. I received my Ph.D. in Computer Science from <a href="https://www.xidian.edu.cn/">Xidian University</a> in 2025. My research focuses on semi-supervised learning and graph neural networks, with publications in top-tier venues including NeurIPS, SIGKDD, AAAI, ICDE, WWW, and IEEE TKDE. I also serve as a reviewer for leading academic journals and conferences, and as Session Chair for WWW 2026 and AAAI 2026.
+I am a <strong>Full Professor</strong> at the <a href="https://cs.nwu.edu.cn/">School of Computer Science</a>, <a href="https://www.nwu.edu.cn/">Northwest University (NWU, 西北大学)</a>, Xi'an, China. Before that, I was a Postdoctoral Fellow at the <a href="https://www.hkust.edu.hk/">Hong Kong University of Science and Technology (HKUST)</a>, working in the Department of Civil and Environmental Engineering. I received my Ph.D. in Computer Science from <a href="https://www.xidian.edu.cn/">Xidian University</a> in 2025. My research focuses on semi-supervised learning and graph neural networks, with publications in top-tier venues including NeurIPS, SIGKDD, AAAI, ICDE, WWW, and IEEE TKDE. I also serve as a reviewer for leading academic journals and conferences, as Session Chair for WWW 2026 and AAAI 2026, and as co-organizer of <a href="https://agentic-mobility-intelligence.github.io/wsdm2027/index.html">AMI’27</a> at WSDM 2027.
 
 News
 ---------------
 <div class="news-box">
   <ul class="news-list">
 
+<li><span class="news-date"><em>2026.11</em></span> 📝📝 Serving as <strong>Guest Editor</strong> for the special issue <a href="https://www.mdpi.com/journal/electronics/special_issues/11RE2HMR5U"><strong>Deep Learning Techniques for Time Series Analysis</strong></a>, <em>Electronics</em> (MDPI).</li>
+<li><span class="news-date"><em>2026.10</em></span> 🎤🎤 Co-organizing <a href="https://agentic-mobility-intelligence.github.io/wsdm2027/index.html"><strong>AMI’27: Agentic Mobility Intelligence</strong></a>, a half-day workshop at <strong>WSDM 2027</strong> (19 February 2027).</li>
 <li><span class="news-date"><em>2026.09</em></span> 👨‍🏫👨‍🏫 I joined the School of Computer Science at Northwest University (NWU, China) as a <strong>Full Professor</strong>!</li>
 <li><span class="news-date"><em>2026.01</em></span> 🎉🎉 Three papers accepted at <strong>WWW 2026 (3 Oral)</strong> as <strong>Oral</strong> presentation!</li>
 <li><span class="news-date"><em>2025.12</em></span> 🎉🎉 One paper accepted at <strong>AAAI 2026 (Oral)</strong> as <strong>Oral</strong> presentation!</li>
@@ -414,6 +416,12 @@ Awards
 
 Services
 --------
+
+**Workshop Organization:**
+- Co-organizer, <a href="https://agentic-mobility-intelligence.github.io/wsdm2027/index.html">AMI’27: Agentic Mobility Intelligence</a>, half-day workshop at WSDM 2027 (19 February 2027), with Zheng Liang, Qinggang Zhang, Zhiwen Zhang, Changyi Ma, and Hong Kam Lo.
+
+**Guest Editor:**
+- <em>Electronics</em> (MDPI), special issue on <a href="https://www.mdpi.com/journal/electronics/special_issues/11RE2HMR5U">Deep Learning Techniques for Time Series Analysis</a>, with Dongyuan Wu, Xunlian Wu, and Xiao Zhang.
 
 **Session Chair:**
 - WWW 2026, Session Chair
