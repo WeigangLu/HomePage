@@ -17,7 +17,7 @@ News
 <div class="news-box">
   <ul class="news-list">
 
-<li><span class="news-date"><em>2026.11</em></span> 📝📝 Serving as <strong>Guest Editor</strong> for the special issue <a href="https://www.mdpi.com/journal/electronics/special_issues/11RE2HMR5U"><strong>Deep Learning Techniques for Time Series Analysis</strong></a>, <em>Electronics</em> (MDPI).</li>
+<li><span class="news-date"><em>2026.11</em></span> 📝📝 Serving as <strong>Guest Editor</strong> for the special issue <a href="https://www.mdpi.com/journal/electronics/special_issues/11RE2HMR5U"><strong>Deep Learning Techniques for Time Series Analysis</strong></a>, <em>Electronics</em></li>
 <li><span class="news-date"><em>2026.10</em></span> 🎤🎤 Co-organizing <a href="https://agentic-mobility-intelligence.github.io/wsdm2027/index.html"><strong>AMI’27: Agentic Mobility Intelligence</strong></a>, a half-day workshop at <strong>WSDM 2027</strong> (19 February 2027).</li>
 <li><span class="news-date"><em>2026.09</em></span> 👨‍🏫👨‍🏫 I joined the School of Computer Science at Northwest University (NWU, China) as a <strong>Full Professor</strong>!</li>
 <li><span class="news-date"><em>2026.01</em></span> 🎉🎉 Three papers accepted at <strong>WWW 2026 (3 Oral)</strong> as <strong>Oral</strong> presentation!</li>
@@ -421,7 +421,7 @@ Services
 - Co-organizer, <a href="https://agentic-mobility-intelligence.github.io/wsdm2027/index.html">AMI’27: Agentic Mobility Intelligence</a>, half-day workshop at WSDM 2027 (19 February 2027), with Zheng Liang, Qinggang Zhang, Zhiwen Zhang, Changyi Ma, and Hong Kam Lo.
 
 **Guest Editor:**
-- <em>Electronics</em> (MDPI), special issue on <a href="https://www.mdpi.com/journal/electronics/special_issues/11RE2HMR5U">Deep Learning Techniques for Time Series Analysis</a>, with Dongyuan Wu, Xunlian Wu, and Xiao Zhang.
+- <em>Electronics</em>, special issue on <a href="https://www.mdpi.com/journal/electronics/special_issues/11RE2HMR5U">Deep Learning Techniques for Time Series Analysis</a>, with Dongyuan Wu, Xunlian Wu, and Xiao Zhang.
 
 **Session Chair:**
 - WWW 2026, Session Chair
