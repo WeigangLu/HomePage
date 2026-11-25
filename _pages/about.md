@@ -17,6 +17,7 @@ News
 <div class="news-box">
   <ul class="news-list">
 
+<li><span class="news-date"><em>2026.11</em></span> 🏆🏆 Our team received the <strong>Bronze Award</strong> of the <a href="https://www.gs1hk.org/SmartMobilityAward#smart-mobility-awards-winners"><strong>Hong Kong ICT Awards 2026: Smart Mobility (Smart Transport)</strong></a> for <strong>Insights Map — Real-Time Predictive Information System for Taxi Drivers</strong>.</li>
 <li><span class="news-date"><em>2026.11</em></span> 📝📝 Serving as <strong>Guest Editor</strong> for the special issue <a href="https://www.mdpi.com/journal/electronics/special_issues/11RE2HMR5U"><strong>Deep Learning Techniques for Time Series Analysis</strong></a>, <em>Electronics</em></li>
 <li><span class="news-date"><em>2026.10</em></span> 🎤🎤 Co-organizing <a href="https://agentic-mobility-intelligence.github.io/wsdm2027/index.html"><strong>AMI’27: Agentic Mobility Intelligence</strong></a>, a half-day workshop at <strong>WSDM 2027</strong> (19 February 2027).</li>
 <li><span class="news-date"><em>2026.09</em></span> 👨‍🏫👨‍🏫 I joined the School of Computer Science at Northwest University (NWU, China) as a <strong>Full Professor</strong>!</li>
@@ -404,6 +405,7 @@ Publications
 
 Awards
 --------
+- 🏆 *2026*, <a href="https://www.gs1hk.org/SmartMobilityAward#smart-mobility-awards-winners">Hong Kong ICT Awards: Smart Mobility (Smart Transport) Bronze Award</a>, for Insights Map — Real-Time Predictive Information System for Taxi Drivers (D-ASH / HKUST)
 - 🏆 *2025*, AAAI Student Travel Award
 - 🏆 *2024*, National Scholarship for Postgraduates
 - 🏆 *2024*, China Scholarship Council (CSC) Scholarship
@@ -430,6 +432,7 @@ Services
 **Journal Reviewer:**
 - IEEE Transactions on Knowledge and Data Engineering (TKDE)
 - IEEE Transactions on Neural Networks and Learning Systems (TNNLS)
+- Information Fusion
 - Information Processing and Management (IP&M)
 - Neurocomputing
 - ACM Transactions on Knowledge Discovery from Data (TKDD)
