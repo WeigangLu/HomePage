@@ -17,6 +17,7 @@ News
 <div class="news-box">
   <ul class="news-list">
 
+<li><span class="news-date"><em>2026.12</em></span> 🎉🎉 One paper accepted at <strong>AAAI 2027</strong>: A Training-Free Generalist Framework for Multi-Pattern Graph Anomaly Detection.</li>
 <li><span class="news-date"><em>2026.11</em></span> 🏆🏆 Our team received the <strong>Bronze Award</strong> of the <a href="https://www.gs1hk.org/SmartMobilityAward#smart-mobility-awards-winners"><strong>Hong Kong ICT Awards 2026: Smart Mobility (Smart Transport)</strong></a> for <strong>Insights Map — Real-Time Predictive Information System for Taxi Drivers</strong>.</li>
 <li><span class="news-date"><em>2026.11</em></span> 📝📝 Serving as <strong>Guest Editor</strong> for the special issue <a href="https://www.mdpi.com/journal/electronics/special_issues/11RE2HMR5U"><strong>Deep Learning Techniques for Time Series Analysis</strong></a>, <em>Electronics</em></li>
 <li><span class="news-date"><em>2026.10</em></span> 🎤🎤 Co-organizing <a href="https://agentic-mobility-intelligence.github.io/wsdm2027/index.html"><strong>AMI’27: Agentic Mobility Intelligence</strong></a>, a half-day workshop at <strong>WSDM 2027</strong> (19 February 2027).</li>
@@ -247,6 +248,13 @@ Publications
 
 <div id="full-publications" class="publication-view" data-publication-view="list" hidden>
   <ul class="full-publication-list">
+    <li>
+      <span class="pub-list-badge">AAAI 2027</span>
+      <span class="pub-list-title">A Training-Free Generalist Framework for Multi-Pattern Graph Anomaly Detection</span><br>
+      <span class="pub-list-authors">
+        Lejing Yan, Yaming Yang, <strong>Weigang Lu</strong>, Ziyu Guan&dagger;, Wei Zhao.
+      </span>
+    </li>
     <li>
       <span class="pub-list-badge">WWW 2026</span>
       <span class="pub-list-title">MessageShift: Fine-Grained Data Augmentation for Graph Neural Networks</span><br>
